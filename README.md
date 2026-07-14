@@ -68,5 +68,5 @@ Python 3.11, with `scikit-learn`, `xgboost`, `statsmodels`, `pytorch`/`keras`, `
 ## Contact
 
 **Badr-eddine Tahir** — Portfolio & Fund Analyst, Natixis Investment Managers
-📧 badr-eddine.tahir@dauphine.eu
+📧 badreddine.tahir.24@neoma-bs.com
 🔗 [LinkedIn](https://www.linkedin.com/in/tahirbadr-eddine/)
